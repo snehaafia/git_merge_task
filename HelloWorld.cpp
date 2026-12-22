@@ -1,7 +1,7 @@
-#include<iostream>
+#include <iostream>
 using namespace std;
 int main()
 {
-cout<<"Hello From FirstBranch!"<<endl;
+cout<<"Hello After resolving conflict!"<<endl;
 return 0;
 }
